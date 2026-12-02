@@ -10,6 +10,16 @@ A portfolio project for tracking metro maintenance incidents, contractor respons
 
 [Run the interactive dashboard](local-demo/README.md) · [Read the Mac browser test results](docs/LOCAL-BROWSER-VALIDATION.md)
 
+## Dashboard and architecture
+
+![Station A dashboard after an overdue acknowledgement triggered one escalation](docs/images/station-a-dashboard.webp)
+
+*Local demo in Chrome on macOS. The scan result and incident totals use synthetic records.*
+
+![Planned Metro workflow from Power Apps through Power Automate and SharePoint to Power BI](docs/images/tenant-architecture.webp)
+
+*Planned Microsoft tenant design. The canvas app also connects to the SharePoint incident list. See the [production plan](docs/PRODUCTION-PLAN.md#2-solution-architecture) for deployment details.*
+
 ## Run the local preflight
 
 From the repository root with Python 3.11 or later
