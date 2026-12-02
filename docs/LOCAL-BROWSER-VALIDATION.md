@@ -13,6 +13,18 @@ The synthetic Station A demo was exercised in Chrome on macOS on 2 December 2026
 
 The final dashboard showed **0 open, 1 escalated, and 2 closed**. These were synthetic records in the local demo.
 
+## Fresh local checkout walkthrough
+
+The follow-up run used a fresh checkout on macOS. All 59 automated tests and 10 preflight checks passed before the browser walkthrough.
+
+| Browser step | Observed result |
+| --- | --- |
+| Close the previously escalated incident | `INC-002` went from Assigned to Acknowledged, then Supervisor review and Closed. The incident showed **Revision 1 · Approved**. |
+| Report a new fault | The incident form created `INC-003` for a synthetic intermittent stop on ESC-01. |
+| Assign and acknowledge on time | The dispatcher assigned `INC-003` with a 09:01 UTC deadline. The contractor acknowledged it at the simulated time of 07:01 UTC. |
+| Rescan | **No new escalations** appeared and the Escalated total stayed at **1**. |
+| Approve the new repair | The supervisor approved `INC-003` revision 1. The dashboard showed **1 open, 1 escalated, and 2 closed**. |
+
 ## Reproduce the automated checks
 
 From the project root with Python 3.11 or later:
