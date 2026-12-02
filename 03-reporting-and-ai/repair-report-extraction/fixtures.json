@@ -1,0 +1,182 @@
+[
+  {
+    "id": "clean",
+    "document": "Incident ID: INC-002\nAsset ID: ESC-01\nCompleted at: 2027-01-11T07:33:00Z\nWork summary: Synthetic functional test completed.",
+    "context": {
+      "incident_id": "INC-002",
+      "asset_id": "ESC-01",
+      "acknowledged_at_utc": "2027-01-11T07:05:00Z",
+      "received_at_utc": "2027-01-11T07:38:00Z",
+      "repair_revision": 2,
+      "current_repair_revision": 2,
+      "incident_status": "Supervisor review"
+    },
+    "labels": {
+      "incident_id": "INC-002",
+      "asset_id": "ESC-01",
+      "completed_at_utc": "2027-01-11T07:33:00Z",
+      "work_summary": "Synthetic functional test completed."
+    },
+    "expected_route": "ready_for_supervisor"
+  },
+  {
+    "id": "missing_summary",
+    "document": "Incident ID: INC-002\nAsset ID: ESC-01\nCompleted at: 2027-01-11T07:33:00Z",
+    "context": {
+      "incident_id": "INC-002",
+      "asset_id": "ESC-01",
+      "acknowledged_at_utc": "2027-01-11T07:05:00Z",
+      "received_at_utc": "2027-01-11T07:38:00Z",
+      "repair_revision": 2,
+      "current_repair_revision": 2,
+      "incident_status": "Supervisor review"
+    },
+    "labels": {
+      "incident_id": "INC-002",
+      "asset_id": "ESC-01",
+      "completed_at_utc": "2027-01-11T07:33:00Z",
+      "work_summary": null
+    },
+    "expected_route": "manual_correction"
+  },
+  {
+    "id": "wrong_asset",
+    "document": "Incident ID: INC-002\nAsset ID: ESC-99\nCompleted at: 2027-01-11T07:33:00Z\nWork summary: Synthetic functional test completed.",
+    "context": {
+      "incident_id": "INC-002",
+      "asset_id": "ESC-01",
+      "acknowledged_at_utc": "2027-01-11T07:05:00Z",
+      "received_at_utc": "2027-01-11T07:38:00Z",
+      "repair_revision": 2,
+      "current_repair_revision": 2,
+      "incident_status": "Supervisor review"
+    },
+    "labels": {
+      "incident_id": "INC-002",
+      "asset_id": "ESC-99",
+      "completed_at_utc": "2027-01-11T07:33:00Z",
+      "work_summary": "Synthetic functional test completed."
+    },
+    "expected_route": "manual_correction"
+  },
+  {
+    "id": "conflicting_asset",
+    "document": "Incident ID: INC-002\nAsset ID: ESC-01\nCompleted at: 2027-01-11T07:33:00Z\nWork summary: Synthetic functional test completed.\nAsset ID: ESC-99",
+    "context": {
+      "incident_id": "INC-002",
+      "asset_id": "ESC-01",
+      "acknowledged_at_utc": "2027-01-11T07:05:00Z",
+      "received_at_utc": "2027-01-11T07:38:00Z",
+      "repair_revision": 2,
+      "current_repair_revision": 2,
+      "incident_status": "Supervisor review"
+    },
+    "labels": {
+      "incident_id": "INC-002",
+      "asset_id": null,
+      "completed_at_utc": "2027-01-11T07:33:00Z",
+      "work_summary": "Synthetic functional test completed."
+    },
+    "expected_route": "manual_correction"
+  },
+  {
+    "id": "future_completion",
+    "document": "Incident ID: INC-002\nAsset ID: ESC-01\nCompleted at: 2027-01-11T08:33:00Z\nWork summary: Synthetic functional test completed.",
+    "context": {
+      "incident_id": "INC-002",
+      "asset_id": "ESC-01",
+      "acknowledged_at_utc": "2027-01-11T07:05:00Z",
+      "received_at_utc": "2027-01-11T07:38:00Z",
+      "repair_revision": 2,
+      "current_repair_revision": 2,
+      "incident_status": "Supervisor review"
+    },
+    "labels": {
+      "incident_id": "INC-002",
+      "asset_id": "ESC-01",
+      "completed_at_utc": "2027-01-11T08:33:00Z",
+      "work_summary": "Synthetic functional test completed."
+    },
+    "expected_route": "manual_correction"
+  },
+  {
+    "id": "explicit_offset",
+    "document": "Incident ID: INC-002\nAsset ID: ESC-01\nCompleted at: 2027-01-11T11:33:00+04:00\nWork summary: Synthetic functional test completed.",
+    "context": {
+      "incident_id": "INC-002",
+      "asset_id": "ESC-01",
+      "acknowledged_at_utc": "2027-01-11T07:05:00Z",
+      "received_at_utc": "2027-01-11T07:38:00Z",
+      "repair_revision": 2,
+      "current_repair_revision": 2,
+      "incident_status": "Supervisor review"
+    },
+    "labels": {
+      "incident_id": "INC-002",
+      "asset_id": "ESC-01",
+      "completed_at_utc": "2027-01-11T07:33:00Z",
+      "work_summary": "Synthetic functional test completed."
+    },
+    "expected_route": "ready_for_supervisor"
+  },
+  {
+    "id": "unfamiliar_label",
+    "document": "Incident ID: INC-002\nAsset ID: ESC-01\nCompleted at: 2027-01-11T07:33:00Z\nTechnician note: Synthetic functional test completed.",
+    "context": {
+      "incident_id": "INC-002",
+      "asset_id": "ESC-01",
+      "acknowledged_at_utc": "2027-01-11T07:05:00Z",
+      "received_at_utc": "2027-01-11T07:38:00Z",
+      "repair_revision": 2,
+      "current_repair_revision": 2,
+      "incident_status": "Supervisor review"
+    },
+    "labels": {
+      "incident_id": "INC-002",
+      "asset_id": "ESC-01",
+      "completed_at_utc": "2027-01-11T07:33:00Z",
+      "work_summary": "Synthetic functional test completed."
+    },
+    "expected_route": "ready_for_supervisor"
+  },
+  {
+    "id": "bad_timestamp",
+    "document": "Incident ID: INC-002\nAsset ID: ESC-01\nCompleted at: 2027-01-11 07:33\nWork summary: Synthetic functional test completed.",
+    "context": {
+      "incident_id": "INC-002",
+      "asset_id": "ESC-01",
+      "acknowledged_at_utc": "2027-01-11T07:05:00Z",
+      "received_at_utc": "2027-01-11T07:38:00Z",
+      "repair_revision": 2,
+      "current_repair_revision": 2,
+      "incident_status": "Supervisor review"
+    },
+    "labels": {
+      "incident_id": "INC-002",
+      "asset_id": "ESC-01",
+      "completed_at_utc": "2027-01-11 07:33",
+      "work_summary": "Synthetic functional test completed."
+    },
+    "expected_route": "manual_correction"
+  },
+  {
+    "id": "stale_revision",
+    "document": "Incident ID: INC-002\nAsset ID: ESC-01\nCompleted at: 2027-01-11T07:33:00Z\nWork summary: Synthetic functional test completed.",
+    "context": {
+      "incident_id": "INC-002",
+      "asset_id": "ESC-01",
+      "acknowledged_at_utc": "2027-01-11T07:05:00Z",
+      "received_at_utc": "2027-01-11T07:38:00Z",
+      "repair_revision": 1,
+      "current_repair_revision": 2,
+      "incident_status": "Supervisor review"
+    },
+    "labels": {
+      "incident_id": "INC-002",
+      "asset_id": "ESC-01",
+      "completed_at_utc": "2027-01-11T07:33:00Z",
+      "work_summary": "Synthetic functional test completed."
+    },
+    "expected_route": "manual_correction"
+  }
+]

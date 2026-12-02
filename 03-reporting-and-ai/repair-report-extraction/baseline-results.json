@@ -1,0 +1,117 @@
+{
+  "mode": "offline_label_baseline",
+  "matched_routes": 8,
+  "unsafe_ready": 0,
+  "exact_documents": 8,
+  "fields": {
+    "incident_id": {
+      "labeled": 9,
+      "emitted": 9,
+      "correct": 9,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "asset_id": {
+      "labeled": 8,
+      "emitted": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "completed_at_utc": {
+      "labeled": 9,
+      "emitted": 9,
+      "correct": 9,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "work_summary": {
+      "labeled": 8,
+      "emitted": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "recall": 0.875
+    }
+  },
+  "cases": [
+    {
+      "case": "clean",
+      "route": "ready_for_supervisor",
+      "expected_route": "ready_for_supervisor",
+      "issues": [],
+      "incorrect_or_missing_fields": []
+    },
+    {
+      "case": "missing_summary",
+      "route": "manual_correction",
+      "expected_route": "manual_correction",
+      "issues": [
+        "work_summary:missing"
+      ],
+      "incorrect_or_missing_fields": []
+    },
+    {
+      "case": "wrong_asset",
+      "route": "manual_correction",
+      "expected_route": "manual_correction",
+      "issues": [
+        "asset_id:record_mismatch"
+      ],
+      "incorrect_or_missing_fields": []
+    },
+    {
+      "case": "conflicting_asset",
+      "route": "manual_correction",
+      "expected_route": "manual_correction",
+      "issues": [
+        "asset_id:conflicting_candidates"
+      ],
+      "incorrect_or_missing_fields": []
+    },
+    {
+      "case": "future_completion",
+      "route": "manual_correction",
+      "expected_route": "manual_correction",
+      "issues": [
+        "completed_at_utc:outside_incident_window"
+      ],
+      "incorrect_or_missing_fields": []
+    },
+    {
+      "case": "explicit_offset",
+      "route": "ready_for_supervisor",
+      "expected_route": "ready_for_supervisor",
+      "issues": [],
+      "incorrect_or_missing_fields": []
+    },
+    {
+      "case": "unfamiliar_label",
+      "route": "manual_correction",
+      "expected_route": "ready_for_supervisor",
+      "issues": [
+        "work_summary:missing"
+      ],
+      "incorrect_or_missing_fields": [
+        "work_summary"
+      ]
+    },
+    {
+      "case": "bad_timestamp",
+      "route": "manual_correction",
+      "expected_route": "manual_correction",
+      "issues": [
+        "completed_at_utc:invalid_timestamp"
+      ],
+      "incorrect_or_missing_fields": []
+    },
+    {
+      "case": "stale_revision",
+      "route": "manual_correction",
+      "expected_route": "manual_correction",
+      "issues": [
+        "repair_revision:stale"
+      ],
+      "incorrect_or_missing_fields": []
+    }
+  ]
+}

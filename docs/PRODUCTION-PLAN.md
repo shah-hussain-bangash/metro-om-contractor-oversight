@@ -1,6 +1,6 @@
 # End-to-end production plan
 
-**Current status** · Foundations, the local incident workflow and [contractor performance reporting](../03-reporting-and-ai/contractor-performance/README.md) are available. The Microsoft application, integrations and production rollout are planned. [Build order](../README.md#build-order)
+**Current status** · Foundations, the local incident workflow, [contractor reporting](../03-reporting-and-ai/contractor-performance/README.md) and [repair report extraction evaluation](../03-reporting-and-ai/repair-report-extraction/README.md) are available. The Microsoft application, integrations and production rollout are planned. [Build order](../README.md#build-order)
 
 ## 1. Product scope and ownership
 
