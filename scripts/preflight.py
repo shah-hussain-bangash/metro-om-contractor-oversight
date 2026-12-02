@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 WORKFLOW = ROOT / "02-incident-workflow"
 REPORT = "03-reporting-and-ai/contractor-performance"
 EXTRACTION = "03-reporting-and-ai/repair-report-extraction"
+RISK = "03-reporting-and-ai/sla-risk"
 RELEASE = "04-production-engineering/release-readiness"
 RECOVERY = "04-production-engineering/recovery-rehearsal"
 MONITORING = "04-production-engineering/monitoring"
@@ -33,7 +34,7 @@ def check(label, passed):
 def main():
     try:
         suites = [(WORKFLOW, "tests")] + [
-            (ROOT, folder) for folder in (REPORT, EXTRACTION, RELEASE, RECOVERY, MONITORING, PILOT, LAUNCH)
+            (ROOT, folder) for folder in (REPORT, EXTRACTION, RISK, RELEASE, RECOVERY, MONITORING, PILOT, LAUNCH)
         ]
         for workdir, suite in suites:
             subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", suite],
@@ -50,6 +51,10 @@ def main():
         check("Report reconciliation", report["incidents"] == 5 and report["acknowledgement_breaches"] == 2)
         extraction = run_json(f"{EXTRACTION}/evaluate.py")
         check("Extraction and supervisor routing", extraction["matched_routes"] == 8 and extraction["unsafe_ready"] == 0)
+        risk = run_json(f"{RISK}/evaluate_risk.py")
+        check("SLA risk holdout reconciliation", risk["test_cases_pending_at_checkpoint"] == 292
+              and risk["three_signal_model"]["false_negatives"] + risk["three_signal_model"]["true_positives"]
+              == risk["test_breaches"])
         release = run_json(f"{RELEASE}/verify_release.py", "--manifest", f"{RELEASE}/demo-release.json",
                            "--artifact", f"{RELEASE}/demo-artifact.txt", "--observations",
                            f"{RELEASE}/demo-observations.csv")

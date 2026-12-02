@@ -32,7 +32,7 @@ From the repository root with Python 3.11 or later
 python scripts/preflight.py
 ```
 
-This runs the test suites and nine synthetic checks. Use the [Microsoft tenant validation guide](docs/TENANT-VALIDATION.md) to provision the sandbox and collect live evidence.
+This runs the test suites and ten synthetic checks. Use the [Microsoft tenant validation guide](docs/TENANT-VALIDATION.md) to provision the sandbox and collect live evidence.
 
 ## Build order
 
@@ -40,7 +40,7 @@ This runs the test suites and nine synthetic checks. Use the [Microsoft tenant v
 | --- | --- | --- |
 | 01 Foundations | [Roles, SharePoint fields, acceptance cases](01-foundations/README.md) · [Fictional incident CSV](01-foundations/incidents.csv) | Available |
 | 02 Incident workflow | [Local demo](02-incident-workflow/README.md) · [02A SharePoint setup](02-incident-workflow/sharepoint/README.md) · [02B Power Apps incident form](02-incident-workflow/power-apps/README.md) · [02C Assignment and SLA](02-incident-workflow/power-automate/README.md) · [02D Repair evidence and review](02-incident-workflow/repair-review/README.md) | Local workflow, schema, escalation and repair review checks passed. Tenant build pending. |
-| 03 Reporting and AI | [03A Contractor performance reporting](03-reporting-and-ai/contractor-performance/README.md) · [03B Repair report extraction and evaluation](03-reporting-and-ai/repair-report-extraction/README.md) | Local KPI and extraction baseline verified. Power BI and AI Builder validation pending. |
+| 03 Reporting and AI | [03A Contractor performance reporting](03-reporting-and-ai/contractor-performance/README.md) · [03B Repair report extraction and evaluation](03-reporting-and-ai/repair-report-extraction/README.md) · [03C SLA breach risk](03-reporting-and-ai/sla-risk/README.md) | Local KPI, extraction and risk evaluation verified. Power BI and AI Builder validation pending. |
 | 04 Production engineering | [04A Access and release readiness](04-production-engineering/release-readiness/README.md) · [04B Recovery rehearsal](04-production-engineering/recovery-rehearsal/README.md) · [04C Monitoring and failure drills](04-production-engineering/monitoring/README.md) | Local release, recovery and monitoring drills passed. Tenant rehearsal pending. |
 | 05 Controlled pilot | [Pilot plan and acceptance cases](05-controlled-pilot/README.md) | Synthetic decision rehearsal passed. Tenant acceptance and owner approval pending. |
 | 06 Launch and handover | [Cutover and support runbook](06-launch-and-handover/README.md) · [Production acceptance checklist](docs/PRODUCTION-PLAN.md#6-production-acceptance-checklist) | Synthetic launch and handover verified locally. Live approvals and deployment pending. |
