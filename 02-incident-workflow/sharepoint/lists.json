@@ -1,0 +1,33 @@
+{
+  "incidents": {
+    "displayName": "Metro Incident Demo",
+    "list": {"template": "genericList"},
+    "columns": [
+      {"name": "IncidentId", "required": true, "indexed": true, "enforceUniqueValues": true, "text": {"maxLength": 64}},
+      {"name": "Station", "required": true, "text": {"maxLength": 120}},
+      {"name": "AssetId", "required": true, "text": {"maxLength": 64}},
+      {"name": "Severity", "required": true, "choice": {"choices": ["Low", "Medium", "High"]}},
+      {"name": "ReportedAtUtc", "required": true, "dateTime": {"format": "dateTime"}},
+      {"name": "Status", "required": true, "indexed": true, "choice": {"choices": ["Reported", "Assigned", "Acknowledged", "Supervisor review", "Closed"]}},
+      {"name": "ContractorId", "text": {"maxLength": 64}},
+      {"name": "AssignedAtUtc", "dateTime": {"format": "dateTime"}},
+      {"name": "AcknowledgementDueAtUtc", "indexed": true, "dateTime": {"format": "dateTime"}},
+      {"name": "AcknowledgedAtUtc", "dateTime": {"format": "dateTime"}},
+      {"name": "EscalatedAtUtc", "dateTime": {"format": "dateTime"}},
+      {"name": "RepairNotes", "text": {"allowMultipleLines": true}},
+      {"name": "RepairRevision", "number": {"decimalPlaces": "none", "minimum": 0}},
+      {"name": "ClosedAtUtc", "dateTime": {"format": "dateTime"}}
+    ]
+  },
+  "escalations": {
+    "displayName": "Metro Escalation Demo",
+    "list": {"template": "genericList"},
+    "columns": [
+      {"name": "EventKey", "required": true, "indexed": true, "enforceUniqueValues": true, "text": {"maxLength": 160}},
+      {"name": "IncidentId", "required": true, "indexed": true, "text": {"maxLength": 64}},
+      {"name": "DetectedAtUtc", "required": true, "dateTime": {"format": "dateTime"}},
+      {"name": "DeliveryStatus", "required": true, "choice": {"choices": ["Pending", "Sent", "Failed", "Unknown"]}},
+      {"name": "DeliveryReference", "text": {"maxLength": 160}}
+    ]
+  }
+}

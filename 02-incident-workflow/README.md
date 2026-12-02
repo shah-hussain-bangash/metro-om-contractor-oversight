@@ -17,7 +17,7 @@ Expected results
 
 ## Microsoft implementation sequence
 
-1. Create the demo SharePoint list using the [field definitions and CSV](../01-foundations/README.md).
+1. Use the [SharePoint setup and Power Platform build](sharepoint/README.md) to prepare the incident and escalation lists.
 2. In Power Apps, build the incident submission form using the demo list. Next add separate actions for dispatcher assignment, contractor acknowledgement, repair submission, and supervisor review.
 3. In Power Automate, record assignment and calculate the two-hour deadline. Add a scheduled cloud flow to check assigned incidents past their deadline. Re-read the current record immediately before writing an overdue event.
 4. Use an incident key to track the demo overdue event and record delivery status separately. Test frequent and repeated scans. Verify that each case generates the expected number of alerts. The local reference exercises serial calls. Configure and test concurrency, retries and uncertain delivery before accepting the tenant implementation.

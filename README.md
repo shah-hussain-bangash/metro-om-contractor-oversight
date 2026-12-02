@@ -11,7 +11,7 @@ A portfolio project for tracking metro maintenance incidents, contractor respons
 | Phase | Start here | Status |
 | --- | --- | --- |
 | 01 Foundations | [Roles, SharePoint fields, acceptance cases](01-foundations/README.md) · [Fictional incident CSV](01-foundations/incidents.csv) | Available |
-| 02 Incident workflow | [Run the local demo and follow the Microsoft build sequence](02-incident-workflow/README.md) | Local workflow verified, tenant build planned |
+| 02 Incident workflow | [Local demo](02-incident-workflow/README.md) · [SharePoint setup and Power Platform build](02-incident-workflow/sharepoint/README.md) | Local workflow and setup plan verified, tenant build pending |
 | 03 Reporting and AI | [Production plan](docs/PRODUCTION-PLAN.md#5-build-sequence-and-definition-of-done) | Planned |
 | 04 Production engineering | [Production plan](docs/PRODUCTION-PLAN.md#5-build-sequence-and-definition-of-done) | Planned |
 | 05 Controlled pilot | [Production plan](docs/PRODUCTION-PLAN.md#5-build-sequence-and-definition-of-done) | Planned |
