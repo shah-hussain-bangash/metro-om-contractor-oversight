@@ -1,0 +1,26 @@
+// Create one Power BI measure at a time using the formulas below.
+
+Reported incidents = COALESCE(COUNTROWS(Incidents), 0)
+
+Open incidents =
+COALESCE(CALCULATE(COUNTROWS(Incidents), KEEPFILTERS(ISBLANK(Incidents[closed_utc]))), 0)
+
+Overdue open =
+COALESCE(CALCULATE(COUNTROWS(Incidents), KEEPFILTERS(Incidents[sla_outcome] = "Overdue open")), 0)
+
+Acknowledgement breaches =
+COALESCE(
+    CALCULATE(COUNTROWS(Incidents), KEEPFILTERS(Incidents[sla_outcome] IN {"Late", "Overdue open"})),
+    0
+)
+
+On-time acknowledgements =
+COALESCE(CALCULATE(COUNTROWS(Incidents), KEEPFILTERS(Incidents[sla_outcome] = "On time")), 0)
+
+SLA eligible = [On-time acknowledgements] + [Acknowledgement breaches]
+
+On-time rate = DIVIDE([On-time acknowledgements], [SLA eligible])
+
+Median response minutes = MEDIAN(Incidents[response_minutes])
+
+Median approved review minutes = MEDIAN(Incidents[approved_review_minutes])
