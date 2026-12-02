@@ -14,7 +14,7 @@ A portfolio project for tracking metro maintenance incidents, contractor respons
 | 02 Incident workflow | [Local demo](02-incident-workflow/README.md) · [02A SharePoint setup](02-incident-workflow/sharepoint/README.md) · [02B Power Apps incident form](02-incident-workflow/power-apps/README.md) · [02C Assignment and SLA](02-incident-workflow/power-automate/README.md) · [02D Repair evidence and review](02-incident-workflow/repair-review/README.md) | Local workflow, schema, escalation and repair review checks passed. Tenant build pending. |
 | 03 Reporting and AI | [03A Contractor performance reporting](03-reporting-and-ai/contractor-performance/README.md) · [03B Repair report extraction and evaluation](03-reporting-and-ai/repair-report-extraction/README.md) | Local KPI and extraction baseline verified. Power BI and AI Builder validation pending. |
 | 04 Production engineering | [04A Access and release readiness](04-production-engineering/release-readiness/README.md) · [04B Recovery rehearsal](04-production-engineering/recovery-rehearsal/README.md) · [04C Monitoring and failure drills](04-production-engineering/monitoring/README.md) | Local release, recovery and monitoring drills passed. Tenant rehearsal pending. |
-| 05 Controlled pilot | [Production plan](docs/PRODUCTION-PLAN.md#5-build-sequence-and-definition-of-done) | Planned |
+| 05 Controlled pilot | [Pilot plan and acceptance cases](05-controlled-pilot/README.md) | Synthetic decision rehearsal passed. Tenant acceptance and owner approval pending. |
 | 06 Launch and handover | [Production acceptance checklist](docs/PRODUCTION-PLAN.md#6-production-acceptance-checklist) | Planned |
 
 ## First workflow

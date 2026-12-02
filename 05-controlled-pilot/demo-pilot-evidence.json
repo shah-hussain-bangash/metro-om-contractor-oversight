@@ -1,0 +1,135 @@
+{
+  "mode": "synthetic",
+  "scope": {
+    "station_id": "Station A",
+    "asset_id": "ESC-01",
+    "contractor_id": "demo-maintenance",
+    "release_id": "synthetic-package-1.0.0.0",
+    "evidence_run_id": "synthetic-pilot-001"
+  },
+  "uat": [
+    {
+      "case_id": "UAT-01",
+      "result": "pass",
+      "evidence_ref": "synthetic-UAT-01"
+    },
+    {
+      "case_id": "UAT-02",
+      "result": "pass",
+      "evidence_ref": "synthetic-UAT-02"
+    },
+    {
+      "case_id": "UAT-03",
+      "result": "pass",
+      "evidence_ref": "synthetic-UAT-03"
+    },
+    {
+      "case_id": "UAT-04",
+      "result": "pass",
+      "evidence_ref": "synthetic-UAT-04"
+    },
+    {
+      "case_id": "UAT-05",
+      "result": "pass",
+      "evidence_ref": "synthetic-UAT-05"
+    },
+    {
+      "case_id": "UAT-06",
+      "result": "pass",
+      "evidence_ref": "synthetic-UAT-06"
+    },
+    {
+      "case_id": "UAT-07",
+      "result": "pass",
+      "evidence_ref": "synthetic-UAT-07"
+    },
+    {
+      "case_id": "UAT-08",
+      "result": "pass",
+      "evidence_ref": "synthetic-UAT-08"
+    },
+    {
+      "case_id": "UAT-09",
+      "result": "pass",
+      "evidence_ref": "synthetic-UAT-09"
+    },
+    {
+      "case_id": "UAT-10",
+      "result": "pass",
+      "evidence_ref": "synthetic-UAT-10"
+    },
+    {
+      "case_id": "UAT-11",
+      "result": "pass",
+      "evidence_ref": "synthetic-UAT-11"
+    },
+    {
+      "case_id": "UAT-12",
+      "result": "pass",
+      "evidence_ref": "synthetic-UAT-12"
+    }
+  ],
+  "gates": {
+    "release_verification": {
+      "result": "pass",
+      "evidence_ref": "synthetic-release_verification"
+    },
+    "access_review": {
+      "result": "pass",
+      "evidence_ref": "synthetic-access_review"
+    },
+    "training_and_support": {
+      "result": "pass",
+      "evidence_ref": "synthetic-training_and_support"
+    },
+    "service_measures": {
+      "result": "pass",
+      "evidence_ref": "synthetic-service_measures"
+    },
+    "rollback_rehearsal": {
+      "result": "pass",
+      "evidence_ref": "synthetic-rollback_rehearsal"
+    }
+  },
+  "migration": {
+    "checkpoint_ref": "synthetic-checkpoint-001",
+    "source": {
+      "incidents": {
+        "INC-001": "fcf632ed87b64ae831943580abc37be6dc7a0a7d14231b6a8b55ca67ab383988",
+        "INC-002": "0899ca7d11104bfbd360063fba3e9a1baeaeac6ac483ab24c7425f558a5f6162"
+      },
+      "repair_revisions": {
+        "INC-001:1": "2687f86ed6784b8a5fca36e6c468e12aa44dc3c7e8137e3160d1a95079bdcd02",
+        "INC-002:1": "68752bf62253f655b49bd5e8d989fc11d439d0e90cccbca77f13180179706cea",
+        "INC-002:2": "2687f86ed6784b8a5fca36e6c468e12aa44dc3c7e8137e3160d1a95079bdcd02"
+      },
+      "attachments": {
+        "INC-001-EVIDENCE-1": "073916243cf9590b8dc1ec761490a9454ed0e2b69e3beffc89c09e79bd995cb5",
+        "INC-002-EVIDENCE-1": "61a62bd1e98401713e0401948582f9a2e8f90e2f5b261dce6ec39825a5a59cf0",
+        "INC-002-EVIDENCE-2": "0d0431ff6fff1bbe4ad4fbf809411698a190991277d006bca8087273b4ea4922"
+      },
+      "escalations": {
+        "INC-002:ack:1": "4f4800ae4e230c871fb987db4594f7e2a8a550b01dbdbfeac3992126a5771bdc"
+      }
+    },
+    "target": {
+      "incidents": {
+        "INC-001": "fcf632ed87b64ae831943580abc37be6dc7a0a7d14231b6a8b55ca67ab383988",
+        "INC-002": "0899ca7d11104bfbd360063fba3e9a1baeaeac6ac483ab24c7425f558a5f6162"
+      },
+      "repair_revisions": {
+        "INC-001:1": "2687f86ed6784b8a5fca36e6c468e12aa44dc3c7e8137e3160d1a95079bdcd02",
+        "INC-002:1": "68752bf62253f655b49bd5e8d989fc11d439d0e90cccbca77f13180179706cea",
+        "INC-002:2": "2687f86ed6784b8a5fca36e6c468e12aa44dc3c7e8137e3160d1a95079bdcd02"
+      },
+      "attachments": {
+        "INC-001-EVIDENCE-1": "073916243cf9590b8dc1ec761490a9454ed0e2b69e3beffc89c09e79bd995cb5",
+        "INC-002-EVIDENCE-1": "61a62bd1e98401713e0401948582f9a2e8f90e2f5b261dce6ec39825a5a59cf0",
+        "INC-002-EVIDENCE-2": "0d0431ff6fff1bbe4ad4fbf809411698a190991277d006bca8087273b4ea4922"
+      },
+      "escalations": {
+        "INC-002:ack:1": "4f4800ae4e230c871fb987db4594f7e2a8a550b01dbdbfeac3992126a5771bdc"
+      }
+    }
+  }
+}

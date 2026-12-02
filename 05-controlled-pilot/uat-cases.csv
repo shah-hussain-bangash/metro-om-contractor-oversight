@@ -1,0 +1,13 @@
+case_id,owner,exercise,expected
+UAT-01,Station reporter,Report an issue on the approved asset,One incident with the correct station asset and UTC time
+UAT-02,Dispatcher,Assign that incident to the pilot contractor,One assignment and correct acknowledgement deadline
+UAT-03,Contractor,Acknowledge exactly at the deadline,On-time SLA result and zero escalation rows
+UAT-04,Operations support,Leave another incident overdue then scan twice,One escalation key and one confirmed sandbox notification
+UAT-05,Operations support,Record a late response before the scheduled scan,The same escalation key is reserved once
+UAT-06,Contractor and supervisor,Submit evidence return it and resubmit,Only the current approved revision closes the incident and earlier decisions remain visible
+UAT-07,Access reviewer,Use a separate identity to access the pilot incident and attachment,Cross-contractor read and write are denied at the data and file layers
+UAT-08,Access reviewer,Use an offboarded identity and a saved evidence link,Former access is denied
+UAT-09,Reporting owner,Reconcile Power BI totals and data watermark,Expected incident counts and current source snapshot match test records
+UAT-10,Operations support,Simulate uncertain notification delivery,Support checks destination evidence before any retry
+UAT-11,Platform owner,Restore in isolation and replay a post-snapshot write,Records and attachments match and a repeat replay creates zero duplicates
+UAT-12,Operations lead,Walk through disabling pilot intake and returning to incumbent workflow,Operator can switch back and reconcile work received after cutover
