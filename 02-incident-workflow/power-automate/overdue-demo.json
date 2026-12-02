@@ -1,0 +1,11 @@
+{
+  "incident": {
+    "IncidentId": "INC-002",
+    "Status": "Assigned",
+    "ContractorId": "DEMO-MAINTENANCE",
+    "AssignedAtUtc": "2027-01-11T05:00:00Z",
+    "AcknowledgementDueAtUtc": "2027-01-11T07:00:00Z",
+    "AcknowledgedAtUtc": null
+  },
+  "existingEventKeys": []
+}

@@ -1,0 +1,21 @@
+{
+  "demoSlaHours": 2,
+  "eventKeySuffix": ":ack:1",
+  "incidentList": "Metro Incident Demo",
+  "escalationList": "Metro Escalation Demo",
+  "assignment": {
+    "before": "Reported",
+    "after": "Assigned",
+    "writes": ["Status", "ContractorId", "AssignedAtUtc", "AcknowledgementDueAtUtc"]
+  },
+  "acknowledgement": {
+    "before": "Assigned",
+    "after": "Acknowledged",
+    "writes": ["Status", "AcknowledgedAtUtc"]
+  },
+  "escalation": {
+    "initialDeliveryStatus": "Pending",
+    "deliveryResults": ["Sent", "Failed", "Unknown"],
+    "writes": ["Title", "EventKey", "IncidentId", "DetectedAtUtc", "DeliveryStatus"]
+  }
+}
