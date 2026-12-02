@@ -1,0 +1,11 @@
+check_id,check,owner,status,evidence_ref,verified_at_utc,reviewer,notes
+TV-01,Provision SharePoint lists,Platform owner,pending,,,,
+TV-02,Report and assign an incident,Operations lead,pending,,,,
+TV-03,Verify SLA and sandbox alert,Flow owner,pending,,,,
+TV-04,Verify revision-bound repair approval,Supervisor,pending,,,,
+TV-05,Verify app data and report access,Access reviewer,pending,,,,
+TV-06,Reconcile report and refresh,Reporting owner,pending,,,,
+TV-07,Evaluate extraction if in scope,AI owner,pending,,,,
+TV-08,Verify monitoring and recovery,Platform owner,pending,,,,
+TV-09,Record pilot acceptance,Operations sponsor,pending,,,,
+TV-10,Record launch and support acceptance,Release owner,pending,,,,

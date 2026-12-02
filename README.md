@@ -6,6 +6,16 @@ A portfolio project for tracking metro maintenance incidents, contractor respons
 
 [End-to-end production plan](docs/PRODUCTION-PLAN.md)
 
+## Run the local preflight
+
+From the repository root with Python 3.11 or later
+
+```sh
+python scripts/preflight.py
+```
+
+This runs the test suites and nine synthetic checks. Use the [Microsoft tenant validation guide](docs/TENANT-VALIDATION.md) to provision the sandbox and collect live evidence.
+
 ## Build order
 
 | Phase | Start here | Status |
