@@ -11,7 +11,7 @@ A portfolio project for tracking metro maintenance incidents, contractor respons
 | Phase | Start here | Status |
 | --- | --- | --- |
 | 01 Foundations | [Roles, SharePoint fields, acceptance cases](01-foundations/README.md) · [Fictional incident CSV](01-foundations/incidents.csv) | Available |
-| 02 Incident workflow | [Local demo](02-incident-workflow/README.md) · [02A SharePoint setup](02-incident-workflow/sharepoint/README.md) · [02B Power Apps incident form](02-incident-workflow/power-apps/README.md) · [02C Power Automate assignment and SLA](02-incident-workflow/power-automate/README.md) | Local workflow, schema and escalation checks passed, tenant build pending |
+| 02 Incident workflow | [Local demo](02-incident-workflow/README.md) · [02A SharePoint setup](02-incident-workflow/sharepoint/README.md) · [02B Power Apps incident form](02-incident-workflow/power-apps/README.md) · [02C Assignment and SLA](02-incident-workflow/power-automate/README.md) · [02D Repair evidence and review](02-incident-workflow/repair-review/README.md) | Local workflow, schema, escalation and repair review checks passed. Tenant build pending. |
 | 03 Reporting and AI | [Production plan](docs/PRODUCTION-PLAN.md#5-build-sequence-and-definition-of-done) | Planned |
 | 04 Production engineering | [Production plan](docs/PRODUCTION-PLAN.md#5-build-sequence-and-definition-of-done) | Planned |
 | 05 Controlled pilot | [Production plan](docs/PRODUCTION-PLAN.md#5-build-sequence-and-definition-of-done) | Planned |
@@ -22,7 +22,7 @@ A portfolio project for tracking metro maintenance incidents, contractor respons
 1. Station staff report a broken escalator.
 2. The maintenance contractor receives the assignment and records when they acknowledge it.
 3. The demo uses a two-hour response deadline. If the contractor misses it, the workflow escalates the incident to a supervisor.
-4. The contractor submits repair notes. The supervisor reviews the work and closes the incident.
+4. The contractor submits repair evidence. A supervisor approves the current revision to close the incident or returns it with feedback.
 5. A dashboard reports open incidents, response times and missed deadlines.
 
 The two-hour deadline is a fictional demo rule.

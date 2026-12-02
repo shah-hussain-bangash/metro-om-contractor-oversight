@@ -16,6 +16,24 @@ class Event:
     revision: int
 
 
+@dataclass(frozen=True)
+class RepairEvidence:
+    revision: int
+    submitted_by: str
+    submitted_at: datetime
+    notes: str
+    reference: str
+
+
+@dataclass(frozen=True)
+class RepairDecision:
+    revision: int
+    reviewed_by: str
+    reviewed_at: datetime
+    approved: bool
+    reason: str
+
+
 @dataclass
 class Incident:
     identifier: str
@@ -30,7 +48,18 @@ class Incident:
     escalated_at: datetime | None = field(init=False, default=None)
     repair_notes: str = field(init=False, default="")
     revision: int = field(init=False, default=0)
+    closed_at: datetime | None = field(init=False, default=None)
     events: list[Event] = field(init=False, default_factory=list)
+    _repair_history: list[RepairEvidence] = field(init=False, default_factory=list)
+    _review_history: list[RepairDecision] = field(init=False, default_factory=list)
+
+    @property
+    def repair_history(self) -> tuple[RepairEvidence, ...]:
+        return tuple(self._repair_history)
+
+    @property
+    def review_history(self) -> tuple[RepairDecision, ...]:
+        return tuple(self._review_history)
 
     def __post_init__(self):
         self._require_role(self.reporter, "reporter")
@@ -63,23 +92,31 @@ class Incident:
         self.status = "Acknowledged"
         self._record("acknowledged", at, actor.identifier)
 
-    def submit_repair(self, actor: Actor, notes: str, at: datetime):
+    def submit_repair(self, actor: Actor, notes: str, at: datetime, *, reference: str = ""):
         self._require_contractor(actor)
         self._require_status("Acknowledged")
         self._require_time(at)
         if not notes.strip():
             raise ValueError("Repair notes are required.")
-        self.repair_notes = notes.strip()
-        self.revision += 1
+        evidence = RepairEvidence(self.revision + 1, actor.identifier, at, notes.strip(), reference.strip())
+        self._repair_history.append(evidence)
+        self.repair_notes = evidence.notes
+        self.revision = evidence.revision
         self.status = "Supervisor review"
         self._record("repair submitted", at, actor.identifier)
 
-    def review(self, actor: Actor, revision: int, approved: bool, at: datetime):
+    def review(self, actor: Actor, revision: int, approved: bool, at: datetime, *, reason: str = ""):
         self._require_role(actor, "supervisor")
         self._require_status("Supervisor review")
         self._require_time(at)
         if revision != self.revision:
             raise ValueError("Review the current repair revision.")
+        evidence = self._repair_history[-1]
+        if actor.identifier.casefold() == evidence.submitted_by.casefold():
+            raise PermissionError("The repair requires an independent supervisor.")
+        decision = RepairDecision(revision, actor.identifier, at, approved, reason.strip())
+        self._review_history.append(decision)
+        self.closed_at = at if approved else None
         self.status = "Closed" if approved else "Acknowledged"
         action = "closed" if approved else "repair returned"
         self._record(action, at, actor.identifier)

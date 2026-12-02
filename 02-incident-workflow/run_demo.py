@@ -24,7 +24,13 @@ def run() -> list[dict]:
                 incident.scan_overdue(start + timedelta(minutes=122))
             response = start + timedelta(minutes=125 if late else 120)
             incident.acknowledge(contractor, response)
-            incident.submit_repair(contractor, "Synthetic inspection and repair note.", response + timedelta(minutes=20))
+            incident.submit_repair(contractor, "Synthetic inspection and repair note.",
+                                   response + timedelta(minutes=20), reference=f"{incident.identifier}-EVIDENCE-1")
+            if late:
+                incident.review(supervisor, 1, False, response + timedelta(minutes=25),
+                                reason="Record the synthetic post-repair test result.")
+                incident.submit_repair(contractor, "Synthetic functional test completed.",
+                                       response + timedelta(minutes=28), reference=f"{incident.identifier}-EVIDENCE-2")
             incident.review(supervisor, incident.revision, True, response + timedelta(minutes=30))
             results.append({
                 "incident": incident.identifier,
@@ -33,6 +39,13 @@ def run() -> list[dict]:
                 "deadline_utc": incident.deadline.isoformat(),
                 "acknowledged_utc": incident.acknowledged_at.isoformat(),
                 "escalations": sum(event.action == "SLA escalated" for event in incident.events),
+                "closed_utc": incident.closed_at.isoformat(),
+                "repair_reviews": [
+                    {"revision": decision.revision, "reviewer": decision.reviewed_by,
+                     "approved": decision.approved, "reason": decision.reason,
+                     "evidence_reference": evidence.reference}
+                    for evidence, decision in zip(incident.repair_history, incident.review_history, strict=True)
+                ],
                 "timeline": [event.action for event in incident.events],
             })
     return results

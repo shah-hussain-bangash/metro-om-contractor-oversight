@@ -29,5 +29,22 @@
       {"name": "DeliveryStatus", "required": true, "choice": {"choices": ["Pending", "Sent", "Failed", "Unknown"]}},
       {"name": "DeliveryReference", "text": {"maxLength": 160}}
     ]
+  },
+  "repairEvidence": {
+    "displayName": "Metro Repair Evidence Demo",
+    "list": {"template": "genericList"},
+    "columns": [
+      {"name": "EvidenceKey", "required": true, "indexed": true, "enforceUniqueValues": true, "text": {"maxLength": 160}},
+      {"name": "IncidentId", "required": true, "indexed": true, "text": {"maxLength": 64}},
+      {"name": "RepairRevision", "required": true, "number": {"decimalPlaces": "none", "minimum": 1}},
+      {"name": "SubmittedBy", "required": true, "text": {"maxLength": 120}},
+      {"name": "SubmittedAtUtc", "required": true, "dateTime": {"format": "dateTime"}},
+      {"name": "RepairNotes", "required": true, "text": {"allowMultipleLines": true}},
+      {"name": "EvidenceReference", "text": {"maxLength": 160}},
+      {"name": "ReviewStatus", "required": true, "choice": {"choices": ["Pending", "Approved", "Returned"]}},
+      {"name": "ReviewedBy", "text": {"maxLength": 120}},
+      {"name": "ReviewedAtUtc", "dateTime": {"format": "dateTime"}},
+      {"name": "ReviewReason", "text": {"allowMultipleLines": true}}
+    ]
   }
 }

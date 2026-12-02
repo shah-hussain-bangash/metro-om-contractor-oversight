@@ -6,18 +6,18 @@ from sharepoint.plan_requests import SEED, build_plan
 
 
 class SharePointPlanTests(unittest.TestCase):
-    def test_plan_has_two_distinct_lists_and_two_incident_seeds(self):
+    def test_plan_has_three_distinct_lists_and_two_incident_seeds(self):
         plan = build_plan()
         lists = plan["create_lists"]
-        self.assertEqual([row["name"] for row in lists], ["incidents", "escalations"])
-        self.assertNotEqual(lists[0]["body"]["displayName"], lists[1]["body"]["displayName"])
+        self.assertEqual([row["name"] for row in lists], ["incidents", "escalations", "repairEvidence"])
+        self.assertEqual(len({row["body"]["displayName"] for row in lists}), 3)
         seeds = plan["seed_incidents_after_schema_verification"]
         self.assertEqual([row["body"]["fields"]["IncidentId"] for row in seeds], ["INC-001", "INC-002"])
         fields = {column["name"] for column in lists[0]["body"]["columns"]} | {"Title"}
         self.assertTrue(all(row["body"]["fields"].keys() <= fields for row in seeds))
 
-    def test_unique_indexed_keys_for_incident_and_escalation(self):
-        for row, name in zip(build_plan()["create_lists"], ("IncidentId", "EventKey")):
+    def test_unique_indexed_keys_for_all_three_lists(self):
+        for row, name in zip(build_plan()["create_lists"], ("IncidentId", "EventKey", "EvidenceKey"), strict=True):
             field = next(column for column in row["body"]["columns"] if column["name"] == name)
             self.assertTrue(field["required"])
             self.assertTrue(field["enforceUniqueValues"])
