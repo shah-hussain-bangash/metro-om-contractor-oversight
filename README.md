@@ -4,6 +4,8 @@ A portfolio project for tracking metro maintenance incidents, contractor respons
 
 **Status** · Project scope documented. The Power Platform implementation and tests are planned.
 
+[End-to-end production plan](docs/PRODUCTION-PLAN.md)
+
 ## First workflow
 
 1. Station staff report a broken escalator.
