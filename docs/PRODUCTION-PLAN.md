@@ -1,6 +1,6 @@
 # End-to-end production plan
 
-**Current status** · The local incident workflow, reporting and extraction checks are available. Production engineering includes [release readiness](../04-production-engineering/release-readiness/README.md) and a [synthetic recovery rehearsal](../04-production-engineering/recovery-rehearsal/README.md). Microsoft tenant validation and production rollout are planned. [Build order](../README.md#build-order)
+**Current status** · The local incident workflow, reporting and extraction checks are available. Production engineering includes [release readiness](../04-production-engineering/release-readiness/README.md), [recovery](../04-production-engineering/recovery-rehearsal/README.md) and [monitoring drills](../04-production-engineering/monitoring/README.md). Microsoft tenant validation and production rollout are planned. [Build order](../README.md#build-order)
 
 ## 1. Product scope and ownership
 

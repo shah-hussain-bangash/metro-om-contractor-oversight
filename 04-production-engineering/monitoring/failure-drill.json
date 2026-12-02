@@ -1,0 +1,101 @@
+{
+  "snapshot_utc": "2027-01-12T09:00:00Z",
+  "incidents": [
+    {
+      "IncidentId": "INC-001",
+      "Status": "Acknowledged",
+      "AcknowledgementDueAtUtc": "2027-01-12T08:50:00Z",
+      "AcknowledgedAtUtc": "2027-01-12T08:50:00Z"
+    },
+    {
+      "IncidentId": "INC-002",
+      "Status": "Assigned",
+      "AcknowledgementDueAtUtc": "2027-01-12T08:40:00Z",
+      "AcknowledgedAtUtc": null
+    },
+    {
+      "IncidentId": "INC-003",
+      "Status": "Assigned",
+      "AcknowledgementDueAtUtc": "2027-01-12T08:40:00Z",
+      "AcknowledgedAtUtc": null
+    },
+    {
+      "IncidentId": "INC-004",
+      "Status": "Acknowledged",
+      "AcknowledgementDueAtUtc": "2027-01-12T08:40:00Z",
+      "AcknowledgedAtUtc": "2027-01-12T08:43:00Z"
+    },
+    {
+      "IncidentId": "INC-005",
+      "Status": "Assigned",
+      "AcknowledgementDueAtUtc": "2027-01-12T08:42:00Z",
+      "AcknowledgedAtUtc": null
+    },
+    {
+      "IncidentId": "INC-006",
+      "Status": "Assigned",
+      "AcknowledgementDueAtUtc": "2027-01-12T08:40:00Z",
+      "AcknowledgedAtUtc": null
+    },
+    {
+      "IncidentId": "INC-007",
+      "Status": "Assigned",
+      "AcknowledgementDueAtUtc": "2027-01-12T08:58:00Z",
+      "AcknowledgedAtUtc": null
+    }
+  ],
+  "escalations": [
+    {
+      "EventKey": "INC-003:ack:1",
+      "IncidentId": "INC-003",
+      "DetectedAtUtc": "2027-01-12T08:41:00Z",
+      "DeliveryStatus": "Pending"
+    },
+    {
+      "EventKey": "INC-004:ack:1",
+      "IncidentId": "INC-004",
+      "DetectedAtUtc": "2027-01-12T08:43:00Z",
+      "DeliveryStatus": "Unknown"
+    },
+    {
+      "EventKey": "INC-005:ack:1",
+      "IncidentId": "INC-005",
+      "DetectedAtUtc": "2027-01-12T08:43:00Z",
+      "DeliveryStatus": "Sent",
+      "DeliveryConfirmedAtUtc": "2027-01-12T08:55:00Z"
+    },
+    {
+      "EventKey": "INC-006:ack:1",
+      "IncidentId": "INC-006",
+      "DetectedAtUtc": "2027-01-12T08:41:00Z",
+      "DeliveryStatus": "Failed"
+    },
+    {
+      "EventKey": "INC-007:ack:1",
+      "IncidentId": "INC-007",
+      "DetectedAtUtc": "2027-01-12T08:59:00Z",
+      "DeliveryStatus": "Sent",
+      "DeliveryConfirmedAtUtc": "2027-01-12T09:00:00Z"
+    }
+  ],
+  "flows": [
+    {
+      "name": "overdue-scan",
+      "last_attempt_status": "Failed",
+      "last_success_utc": "2027-01-12T08:50:00Z"
+    },
+    {
+      "name": "repair-review-watchdog",
+      "last_attempt_status": "No runs",
+      "last_success_utc": null
+    }
+  ],
+  "reports": [
+    {
+      "name": "contractor-performance",
+      "last_attempt_status": "Succeeded",
+      "last_success_utc": "2027-01-12T08:50:00Z",
+      "data_watermark_utc": "2027-01-12T06:55:00Z"
+    }
+  ]
+}
