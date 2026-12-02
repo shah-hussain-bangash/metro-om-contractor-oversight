@@ -1,0 +1,13 @@
+{
+  "list": "Metro Incident Demo",
+  "form": "frmReport",
+  "fields": [
+    {"column": "Title", "card": "cardTitle", "source": "reporter", "type": "text"},
+    {"column": "Station", "card": "cardStation", "source": "reporter", "type": "text"},
+    {"column": "AssetId", "card": "cardAsset", "source": "reporter", "type": "text"},
+    {"column": "Severity", "card": "cardSeverity", "source": "reporter", "type": "choice"},
+    {"column": "IncidentId", "card": "cardIncidentId", "source": "generated", "type": "text"},
+    {"column": "ReportedAtUtc", "card": "cardReportedAt", "source": "generated", "type": "dateTime"},
+    {"column": "Status", "card": "cardStatus", "source": "generated", "type": "choice", "default": "Reported"}
+  ]
+}
