@@ -1,6 +1,6 @@
 # End-to-end production plan
 
-**Current status** · Scope and acceptance plan. The application, integrations and production rollout are planned.
+**Current status** · Foundations and the local incident workflow are available. The Microsoft application, integrations and production rollout are planned. [Build order](../README.md#build-order)
 
 ## 1. Product scope and ownership
 

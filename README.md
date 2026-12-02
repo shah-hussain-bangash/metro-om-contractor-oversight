@@ -2,9 +2,20 @@
 
 A portfolio project for tracking metro maintenance incidents, contractor response deadlines and repair approvals. O&M means operations and maintenance. The demo uses a fictional station, contractor and asset.
 
-**Status** · Project scope documented. The Power Platform implementation and tests are planned.
+**Status** · Foundations and the locally tested incident workflow are available. Power Platform implementation and tenant testing are planned.
 
 [End-to-end production plan](docs/PRODUCTION-PLAN.md)
+
+## Build order
+
+| Phase | Start here | Status |
+| --- | --- | --- |
+| 01 Foundations | [Roles, SharePoint fields, acceptance cases](01-foundations/README.md) · [Fictional incident CSV](01-foundations/incidents.csv) | Available |
+| 02 Incident workflow | [Run the local demo and follow the Microsoft build sequence](02-incident-workflow/README.md) | Local workflow verified, tenant build planned |
+| 03 Reporting and AI | [Production plan](docs/PRODUCTION-PLAN.md#5-build-sequence-and-definition-of-done) | Planned |
+| 04 Production engineering | [Production plan](docs/PRODUCTION-PLAN.md#5-build-sequence-and-definition-of-done) | Planned |
+| 05 Controlled pilot | [Production plan](docs/PRODUCTION-PLAN.md#5-build-sequence-and-definition-of-done) | Planned |
+| 06 Launch and handover | [Production acceptance checklist](docs/PRODUCTION-PLAN.md#6-production-acceptance-checklist) | Planned |
 
 ## First workflow
 

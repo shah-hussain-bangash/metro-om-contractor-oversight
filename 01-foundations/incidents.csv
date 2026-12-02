@@ -1,0 +1,3 @@
+IncidentId,Title,Station,AssetId,Severity,ReportedAtUtc,Status
+INC-001,Escalator stops during service,Station A,ESC-01,High,2027-01-10T05:00:00Z,Reported
+INC-002,Escalator stops during service,Station A,ESC-01,High,2027-01-11T05:00:00Z,Reported
