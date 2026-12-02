@@ -1,0 +1,21 @@
+case_id,role,surface,operation,scope,expected
+reporter_create,Station reporter,App,Create incident,Assigned station,allow
+reporter_cross_station,Station reporter,Data source,Read incident,Other station,deny
+dispatcher_assign,Dispatcher,App,Assign contractor,Assigned station,allow
+contractor_assigned_read,Contractor,App,Read incident,Assigned incident,allow
+contractor_other_read,Contractor,Data source,Read incident,Other contractor,deny
+contractor_other_write,Contractor,Data source,Update incident,Other contractor,deny
+contractor_acknowledge,Contractor,Flow,Acknowledge incident,Assigned incident,allow
+contractor_submit,Contractor,Flow,Submit repair evidence,Assigned incident,allow
+contractor_approve,Contractor,Flow,Approve repair,Assigned incident,deny
+contractor_evidence,Contractor,File link,Read evidence,Assigned incident,allow
+contractor_other_evidence,Contractor,File link,Read evidence,Other contractor,deny
+contractor_report,Contractor,Power BI,Read report,Internal report,deny
+supervisor_read_evidence,Supervisor,File link,Read evidence,Assigned review,allow
+supervisor_approve,Supervisor,Flow,Approve current revision,Assigned review,allow
+supervisor_stale,Supervisor,Flow,Approve stale revision,Assigned review,deny
+pmo_report,PMO viewer,Power BI,Read report,Authorized scope,allow
+pmo_outside_scope,PMO viewer,Power BI,Read report rows,Unauthorized scope,deny
+pmo_evidence,PMO viewer,File link,Read evidence,Operational file,deny
+pmo_export,PMO viewer,Power BI,Export detail,Operational rows,deny
+offboarded_user,Offboarded contractor,File link,Read previously accessible evidence,Former assignment,deny

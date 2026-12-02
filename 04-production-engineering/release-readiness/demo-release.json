@@ -1,0 +1,48 @@
+{
+  "version": "1.0.0.0",
+  "target": "production",
+  "package_type": "managed",
+  "environments": {
+    "development": {
+      "environment_id": "demo-development-environment-id",
+      "operational_store_id": "demo-development-operational-store-id",
+      "evidence_store_id": "demo-development-evidence-store-id",
+      "report_workspace_id": "demo-development-report-workspace-id",
+      "connection_binding_id": "demo-development-connection-binding-id",
+      "data_class": "synthetic",
+      "notification_mode": "sandbox"
+    },
+    "test": {
+      "environment_id": "demo-test-environment-id",
+      "operational_store_id": "demo-test-operational-store-id",
+      "evidence_store_id": "demo-test-evidence-store-id",
+      "report_workspace_id": "demo-test-report-workspace-id",
+      "connection_binding_id": "demo-test-connection-binding-id",
+      "data_class": "synthetic",
+      "notification_mode": "sandbox"
+    },
+    "production": {
+      "environment_id": "demo-production-environment-id",
+      "operational_store_id": "demo-production-operational-store-id",
+      "evidence_store_id": "demo-production-evidence-store-id",
+      "report_workspace_id": "demo-production-report-workspace-id",
+      "connection_binding_id": "demo-production-connection-binding-id",
+      "data_class": "restricted",
+      "notification_mode": "operational"
+    }
+  },
+  "tested": {
+    "environment_id": "demo-test-environment-id",
+    "artifact_sha256": "cd6c1de87c30f9d4983f9f21167a3e4b5100cc193b434ecad48d942ebdaff862",
+    "evidence_ref": "SYNTHETIC-TEST-RUN",
+    "access_observations_sha256": "7825a92b2f9447172023da8490fe145422e0abbc36db4781ab50f9c602d67d7e"
+  },
+  "target_binding_review": {
+    "environment_id": "demo-production-environment-id",
+    "evidence_ref": "SYNTHETIC-BINDING-REVIEW"
+  },
+  "release_approval": {
+    "artifact_sha256": "cd6c1de87c30f9d4983f9f21167a3e4b5100cc193b434ecad48d942ebdaff862",
+    "evidence_ref": "SYNTHETIC-APPROVAL"
+  }
+}
