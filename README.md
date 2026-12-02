@@ -1,5 +1,9 @@
 # Metro O&M Contractor Oversight
 
+![Concept illustration of maintenance engineers reviewing an inspection checklist at a metro station](./docs/images/metro-operations-cover.webp)
+
+*Concept illustration for the fictional Station A demo.*
+
 A portfolio project for tracking metro maintenance incidents, contractor response deadlines and repair approvals. O&M means operations and maintenance. The demo uses a fictional station, contractor and asset.
 
 **Status** · All six phases have portfolio deliverables, including a synthetic launch and handover rehearsal. Live Microsoft tenant validation, pilot sign-off and production launch are pending.
