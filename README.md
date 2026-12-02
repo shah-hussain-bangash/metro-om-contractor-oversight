@@ -2,7 +2,7 @@
 
 A portfolio project for tracking metro maintenance incidents, contractor response deadlines and repair approvals. O&M means operations and maintenance. The demo uses a fictional station, contractor and asset.
 
-**Status** · The incident workflow, contractor reporting, repair extraction and production release checks are available locally. Microsoft tenant validation is pending.
+**Status** · All six phases have portfolio deliverables, including a synthetic launch and handover rehearsal. Live Microsoft tenant validation, pilot sign-off and production launch are pending.
 
 [End-to-end production plan](docs/PRODUCTION-PLAN.md)
 
@@ -15,7 +15,7 @@ A portfolio project for tracking metro maintenance incidents, contractor respons
 | 03 Reporting and AI | [03A Contractor performance reporting](03-reporting-and-ai/contractor-performance/README.md) · [03B Repair report extraction and evaluation](03-reporting-and-ai/repair-report-extraction/README.md) | Local KPI and extraction baseline verified. Power BI and AI Builder validation pending. |
 | 04 Production engineering | [04A Access and release readiness](04-production-engineering/release-readiness/README.md) · [04B Recovery rehearsal](04-production-engineering/recovery-rehearsal/README.md) · [04C Monitoring and failure drills](04-production-engineering/monitoring/README.md) | Local release, recovery and monitoring drills passed. Tenant rehearsal pending. |
 | 05 Controlled pilot | [Pilot plan and acceptance cases](05-controlled-pilot/README.md) | Synthetic decision rehearsal passed. Tenant acceptance and owner approval pending. |
-| 06 Launch and handover | [Production acceptance checklist](docs/PRODUCTION-PLAN.md#6-production-acceptance-checklist) | Planned |
+| 06 Launch and handover | [Cutover and support runbook](06-launch-and-handover/README.md) · [Production acceptance checklist](docs/PRODUCTION-PLAN.md#6-production-acceptance-checklist) | Synthetic launch and handover verified locally. Live approvals and deployment pending. |
 
 ## First workflow
 

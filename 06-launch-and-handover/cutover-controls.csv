@@ -1,0 +1,15 @@
+control_id,stage,owner,verification
+pilot_accepted,precutover,Operations sponsor,Review the signed pilot outcome and any conditions for expansion
+release_verified,precutover,Release owner,Match the approved managed solution and target bindings to the candidate
+data_reconciled,precutover,Data owner,Reconcile records evidence and pending escalations at the migration checkpoint
+access_verified,precutover,Access reviewer,Verify allowed access and denied cross-contractor and offboarded access
+rollback_ready,precutover,Platform owner,Confirm the recovery point and fallback procedure with a tested replay
+support_staffed,precutover,Operations lead,Confirm primary and backup coverage for launch and enhanced support
+baseline_recorded,precutover,Reporting owner,Record baseline and pilot KPIs with their windows and denominators
+workflow_smoke,postcutover,Operations lead,Verify report assignment acknowledgement repair submission and authorized closure
+alert_smoke,postcutover,Flow owner,Confirm the designated test alert and its unique escalation key
+report_smoke,postcutover,Reporting owner,Confirm the report refresh source watermark and totals
+access_smoke,postcutover,Access reviewer,Verify correct access and denied scope using designated identities
+postcutover_reconciled,postcutover,Data owner,Reconcile records pending writes evidence and delivery ledger after cutover
+handover_accepted,handover,Support lead,Accept ownership support coverage open issues and known limitations
+review_scheduled,handover,Operations sponsor,Record the next service review and responsible owner

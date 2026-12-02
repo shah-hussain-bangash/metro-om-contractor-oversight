@@ -1,0 +1,106 @@
+{
+  "mode": "synthetic",
+  "candidate": {
+    "release_id": "synthetic-1.0.0.0",
+    "sha256": "78b518dda5781a502a5e3e37f79c4d58c451e4a9b7a6d0d8937d73b8ee990b0b",
+    "scope_ref": "synthetic-Station-A-ESC-01"
+  },
+  "window": {
+    "reference": "synthetic-window-01",
+    "opens_utc": "2027-01-13T09:00:00Z",
+    "closes_utc": "2027-01-13T09:30:00Z",
+    "verification_due_utc": "2027-01-13T10:00:00Z"
+  },
+  "cutover_started_utc": "2027-01-13T09:10:00Z",
+  "evaluated_at_utc": "2027-01-13T10:10:00Z",
+  "approvals": {
+    "operations_sponsor": {
+      "decision": "approve",
+      "evidence_ref": "synthetic-operations_sponsor",
+      "at_utc": "2027-01-13T08:50:00Z",
+      "candidate_sha256": "78b518dda5781a502a5e3e37f79c4d58c451e4a9b7a6d0d8937d73b8ee990b0b",
+      "scope_ref": "synthetic-Station-A-ESC-01",
+      "window_ref": "synthetic-window-01"
+    },
+    "release_owner": {
+      "decision": "approve",
+      "evidence_ref": "synthetic-release_owner",
+      "at_utc": "2027-01-13T08:50:00Z",
+      "candidate_sha256": "78b518dda5781a502a5e3e37f79c4d58c451e4a9b7a6d0d8937d73b8ee990b0b",
+      "scope_ref": "synthetic-Station-A-ESC-01",
+      "window_ref": "synthetic-window-01"
+    }
+  },
+  "controls": {
+    "pilot_accepted": {
+      "result": "pass",
+      "evidence_ref": "synthetic-pilot_accepted",
+      "at_utc": "2027-01-13T08:45:00Z"
+    },
+    "release_verified": {
+      "result": "pass",
+      "evidence_ref": "synthetic-release_verified",
+      "at_utc": "2027-01-13T08:45:00Z"
+    },
+    "data_reconciled": {
+      "result": "pass",
+      "evidence_ref": "synthetic-data_reconciled",
+      "at_utc": "2027-01-13T08:45:00Z"
+    },
+    "access_verified": {
+      "result": "pass",
+      "evidence_ref": "synthetic-access_verified",
+      "at_utc": "2027-01-13T08:45:00Z"
+    },
+    "rollback_ready": {
+      "result": "pass",
+      "evidence_ref": "synthetic-rollback_ready",
+      "at_utc": "2027-01-13T08:45:00Z"
+    },
+    "support_staffed": {
+      "result": "pass",
+      "evidence_ref": "synthetic-support_staffed",
+      "at_utc": "2027-01-13T08:45:00Z"
+    },
+    "baseline_recorded": {
+      "result": "pass",
+      "evidence_ref": "synthetic-baseline_recorded",
+      "at_utc": "2027-01-13T08:45:00Z"
+    },
+    "workflow_smoke": {
+      "result": "pass",
+      "evidence_ref": "synthetic-workflow_smoke",
+      "at_utc": "2027-01-13T09:50:00Z"
+    },
+    "alert_smoke": {
+      "result": "pass",
+      "evidence_ref": "synthetic-alert_smoke",
+      "at_utc": "2027-01-13T09:50:00Z"
+    },
+    "report_smoke": {
+      "result": "pass",
+      "evidence_ref": "synthetic-report_smoke",
+      "at_utc": "2027-01-13T09:50:00Z"
+    },
+    "access_smoke": {
+      "result": "pass",
+      "evidence_ref": "synthetic-access_smoke",
+      "at_utc": "2027-01-13T09:50:00Z"
+    },
+    "postcutover_reconciled": {
+      "result": "pass",
+      "evidence_ref": "synthetic-postcutover_reconciled",
+      "at_utc": "2027-01-13T09:50:00Z"
+    },
+    "handover_accepted": {
+      "result": "pass",
+      "evidence_ref": "synthetic-handover_accepted",
+      "at_utc": "2027-01-13T10:05:00Z"
+    },
+    "review_scheduled": {
+      "result": "pass",
+      "evidence_ref": "synthetic-review_scheduled",
+      "at_utc": "2027-01-13T10:05:00Z"
+    }
+  }
+}
