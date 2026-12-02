@@ -6,6 +6,8 @@ A portfolio project for tracking metro maintenance incidents, contractor respons
 
 [End-to-end production plan](docs/PRODUCTION-PLAN.md)
 
+[Download the Metro O&M local setup ZIP](downloads/Metro-OM-Local-Setup.zip)
+
 ## Run the local preflight
 
 From the repository root with Python 3.11 or later
